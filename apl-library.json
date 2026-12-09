@@ -1,20 +1,20 @@
 {
-  "name": "meilisearch_fastapi",
-  "package": "meilisearch-fastapi",
-  "version": "1.0.0",
-  "title": "مكتبة meilisearch_fastapi — مكتبة meilisearch_fastapi للغة APL للغة APL",
-  "description": "مكتبة meilisearch_fastapi للغة APL. كلمات عربية للغة APL تلف حزمة meilisearch_fastapi.",
-  "entry": "meilisearch_fastapi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "meilisearch-fastapi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "meilisearch_fastapi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-meilisearch_fastapi"
+ "name": "meilisearch_fastapi",
+ "package": "meilisearch-fastapi",
+ "version": "1.0.0",
+ "title": "مكتبة meilisearch_fastapi للغة APL",
+ "description": "مكتبة meilisearch_fastapi للغة APL. كلمات عربية للغة APL تلف حزمة meilisearch_fastapi.",
+ "entry": "meilisearch_fastapi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "meilisearch-fastapi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "meilisearch_fastapi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-meilisearch_fastapi"
 }
